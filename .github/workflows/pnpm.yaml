@@ -59,9 +59,9 @@ jobs:
         uses: docker/build-push-action@v2
         with:
             context: pnpm/
-            file: pnpm/Dockerfile-22.17.0-bullseye-pnpm
+            file: pnpm/Dockerfile-22.17.0-bookworm-pnpm
             platforms: linux/amd64
             push: true
             tags: |
-               wumingq/pnpm:10.13.1-22.17.0-bullseye-node
-               registry.cn-shanghai.aliyuncs.com/wumingq/pnpm:10.13.1-22.17.0-bullseye-node
+               wumingq/pnpm:10.13.1-22.17.0-bookworm-node
+               registry.cn-shanghai.aliyuncs.com/wumingq/pnpm:10.13.1-22.17.0-bookworm-node
